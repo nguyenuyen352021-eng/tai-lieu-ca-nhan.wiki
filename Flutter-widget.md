@@ -1,4 +1,4 @@
-# Tùy chỉnh hành vi của con trỏ chuột trong Flutter với `Listener`
+# Tùy chỉnh hành vi cuộn trong Flutter với `Listener`
 
 Widget `Listener` cho phép lắng nghe trực tiếp các sự kiện con trỏ thô (`PointerEvent`) trong Flutter, hỗ trợ bắt tín hiệu cuộn chuột/trackpad qua `onPointerSignal` (`PointerScrollEvent`) mà không can thiệp vào hệ thống tranh chấp cử chỉ (`GestureArena`).
 
@@ -66,12 +66,14 @@ Khi kết hợp `onPointerSignal` với `PointerScrollEvent` bọc quanh `ListVi
 
 ### Sự phụ thuộc nền tảng của `scrollDelta`
 
-- Độ lớn và dấu của `scrollDelta.dx` / `scrollDelta.dy` thay đổi theo hướng cuộn, cài đặt hệ thống (ví dụ *Natural scrolling* trên macOS), thiết bị đầu vào và nền tảng (Web, macOS, Windows, Linux). Không giả định một giá trị cố định cho mọi môi trường.
+- Độ lớn và dấu của `scrollDelta.dx` / `scrollDelta.dy` thay đổi theo hướng cuộn, cài đặt hệ thống (ví dụ *Natural scrolling* trên macOS), thiết bị đ
+<img width="1871" height="552" alt="Screenshot 2026-12-09 at 16 04 27" src="https://github.com/user-attachments/assets/23083958-d777-4dd2-b110-548be1698be8" />
+ầu vào và nền tảng (Web, macOS, Windows, Linux). Không giả định một giá trị cố định cho mọi môi trường.
 
 ---
 
 ## 3. Ví dụ minh họa
-<img width="1871" height="552" alt="Screenshot 2026-12-09 at 16 04 27" src="https://github.com/user-attachments/assets/cfda52a2-9a92-4237-bd16-4b8c4cd984a3" />
+
 ```dart
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
@@ -296,12 +298,9 @@ class _AllListenerEventsPageState extends State<AllListenerEventsPage> {
                       );
                     },
                   ),
-
-
           ),
         ],
       ),
     );
   }
 }
-```
