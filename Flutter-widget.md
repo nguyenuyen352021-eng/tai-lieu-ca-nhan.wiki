@@ -71,7 +71,7 @@ Khi kết hợp `onPointerSignal` với `PointerScrollEvent` bọc quanh `ListVi
 ---
 
 ## 3. Ví dụ minh họa
-
+<img width="1871" height="552" alt="Screenshot 2026-12-09 at 16 04 27" src="https://github.com/user-attachments/assets/cfda52a2-9a92-4237-bd16-4b8c4cd984a3" />
 ```dart
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
@@ -304,4 +304,3 @@ class _AllListenerEventsPageState extends State<AllListenerEventsPage> {
     );
   }
 }
-<img width="1871" height="552" alt="Screenshot 2026-12-09 at 16 04 27" src="https://github.com/user-attachments/assets/cfda52a2-9a92-4237-bd16-4b8c4cd984a3" />
